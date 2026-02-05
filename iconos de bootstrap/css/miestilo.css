@@ -1,0 +1,88 @@
+.icon-lg {
+    font-size: 50px;
+    color: #198754;
+}
+
+#topbar{
+    background-color: #09947d;
+     padding-top: 5px;
+    padding-bottom: 5px;
+}
+
+#topbar{
+    color: white;
+    font-weight: bold;
+}
+
+.icon-blanco{
+    color: white;
+}
+
+.ml-10{
+    margin-left: 10px;
+}
+
+#topbar span{
+    color: white;
+    font-weight: bold;
+}
+
+#hero{
+    padding-top: 80px;
+    padding-bottom: 80px;
+    background-color: #09947809;
+}
+
+.img-redonda{
+    border-radius: 20px;
+}
+
+#servicios-iconos{
+    padding-top: 80px;
+    padding-bottom: 80px;
+
+}
+
+.icono-servicios{
+    background-color: #09947831;
+    padding: 20px;
+    font-size: 50px;
+    color: #198754;
+     border-radius: 55px;
+}
+
+.titulo-about{
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+.numeros{
+    font-size: 60px;
+    color: #198754;
+}
+
+.letras-gris{
+    color: #444444;
+    text-transform: uppercase;
+
+}
+
+#news{
+    background-color: #09947805;
+    padding-top: 80px;
+    padding-bottom: 80px;
+    text-align: center;
+}
+
+.mrg-footer{
+    margin-top: 40px;
+    margin-bottom: 40px;
+}
+
+.center{
+    text-align: center;
+}
+
+#color-footer{
+    background-color: #ffffff84;
+}
